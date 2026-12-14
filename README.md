@@ -1,3 +1,5 @@
+> **维护状态：本项目已停止维护，不再发布更新或提供支持。现有版本仍可下载使用，但可能存在未修复的问题。**
+
 <p align="center">
   <a href="./README.md">简体中文</a> ·
   <a href="./README.en.md">English</a>

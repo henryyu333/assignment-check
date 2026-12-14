@@ -1,3 +1,5 @@
+> **Maintenance status: This project is no longer maintained. No further updates or support will be provided. Existing releases remain available but may contain unresolved issues.**
+
 <p align="center">
   <a href="./README.md">简体中文</a> ·
   <a href="./README.en.md">English</a>
